@@ -1,0 +1,61 @@
+/* Container for the EV Payment Display page */
+.ev-display-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px 20px;
+  background-color: rgba(255, 255, 255, 0.97);
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.ev-display-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #0e3e9c;
+  font-weight: 700;
+}
+
+/* Table wrapper for horizontal scrolling on small screens */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+/* Table styling */
+.ev-display-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  min-width: 650px;
+}
+
+.ev-display-table th,
+.ev-display-table td {
+  padding: 12px 10px;
+  text-align: center;
+  border-bottom: 1px solid #ccc;
+}
+
+.ev-display-table th {
+  background-color: #e3f2fd;
+  color: #0e3e9c;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.ev-display-table td {
+  background-color: #fff;
+  font-size: 15px;
+}
+
+.ev-display-table tr:nth-child(even) td {
+  background-color: #f9fafb;
+}
+
+/* Total row styling */
+.total-row td {
+  background-color: #f1f8e9;
+  font-weight: bold;
+  font-size: 16px;
+}
